@@ -111,3 +111,26 @@ footer {
   font-size: 1.1rem;
   color: #0004ED;
 }
+.literary-article {
+  margin: 30px auto;
+  max-width: 750px;
+  padding: 25px;
+  background-color: rgba(255, 255, 255, 0.55);
+  border: 4px solid #004FED;
+  border-radius: 12px;
+}
+
+.literary-article h2 {
+  font-family: 'Merienda', cursive;
+  color: #004FED;
+  text-align: center;
+  margin-top: 0;
+}
+
+.article-content p {
+  text-align: left;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #0004ED;
+  margin-bottom: 16px;
+}
