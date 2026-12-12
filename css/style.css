@@ -138,12 +138,31 @@ footer {
   color: #0004ED;
   margin-bottom: 16px;
 }
+.article-content p:first-child::first-letter {
+  font-family: 'Merienda', cursive;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #004FED;
+  float: left;
+  line-height: 0.85;
+  padding-right: 10px;
+  padding-top: 4px;
+}
 /* Tablet Breakpoint (960px / 60em and up) */
 @media screen and (min-width: 60em) {
   .gallery-grid {
     flex-direction: column;
     align-items: center;
+  .literary-article {
+    max-width: 90%;
   }
+
+  .article-content {
+    max-width: 100%;
+    columns: 20rem;
+    column-gap: 2rem;
+  }
+}
 
   .gallery figure {
     display: grid;
