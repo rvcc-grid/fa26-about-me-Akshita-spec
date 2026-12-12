@@ -32,6 +32,9 @@ footer {
     border-top: 5px solid #0004ED;
 }
 .hobbies {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   margin: 25px auto;
   max-width: 600px;
   padding: 20px;
@@ -46,6 +49,7 @@ footer {
   color: #004FED;
   text-align: center;
   margin-top: 0;
+  margin-bottom: 10px;
 }
 
 .hobbies ul {
@@ -133,4 +137,28 @@ footer {
   line-height: 1.7;
   color: #0004ED;
   margin-bottom: 16px;
+}
+/* Tablet Breakpoint (960px / 60em and up) */
+@media screen and (min-width: 60em) {
+  .gallery-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery figure {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    width: 90%;
+    max-width: 850px;
+    align-items: center;
+  }
+
+  .gallery figcaption {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.75rem;
+    margin-left: 1rem;
+    margin-top: 0;
+  }
 }
