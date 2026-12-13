@@ -65,11 +65,62 @@
   </figure>
 </section>
 
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form method="post" action="https://api.web3forms.com/submit">
+    <input type="hidden" name="access_key" value="20ee0014-9fb5-4dda-97a9-2ebdd281a40f">
+    <input type="hidden" name="subject" value="New message from my About Me page">
+    <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-Akshita-spec/thanks.html">
+
+    <fieldset>
+      <legend>Contact Form</legend>
+
+      <label for="name">Name (required):</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email (required):</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="phone">Phone (optional):</label>
+      <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+
+      <label for="phone-type">Phone Type (optional):</label>
+      <select id="phone-type" name="phone_type">
+        <option value="">-- Select phone type --</option>
+        <option value="mobile">Mobile</option>
+        <option value="home">Home</option>
+        <option value="work">Work</option>
+      </select>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+      <p>Would you like a follow-up?</p>
+      <ul class="radio-list">
+        <li>
+          <input type="radio" id="followup-yes" name="followup" value="Yes" checked>
+          <label for="followup-yes">Yes, please follow up</label>
+        </li>
+        <li>
+          <input type="radio" id="followup-no" name="followup" value="No">
+          <label for="followup-no">No follow-up needed</label>
+        </li>
+      </ul>
+
+      <div data-class="h-captcha" data-captcha="true"></div>
+
+      <button type="submit">Send Message</button>
+    </fieldset>
+  </form>
+</section>
+
 </main>
 
    <footer>
         <p>&copy; 2026 Designed by Akshita</p>
     </footer>
+
+<script src="https://web3forms.com/client/script.js" async defer></script>
 
 </body>
 </html>
