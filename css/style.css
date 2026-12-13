@@ -31,6 +31,7 @@ footer {
     padding: 15px;
     border-top: 5px solid #0004ED;
 }
+
 .hobbies {
   display: flex;
   flex-direction: column;
@@ -62,6 +63,7 @@ footer {
 .hobbies li {
   margin-bottom: 8px;
 }
+
 .gallery {
   margin: 30px auto;
   max-width: 1000px;
@@ -115,6 +117,7 @@ footer {
   font-size: 1.1rem;
   color: #0004ED;
 }
+
 .literary-article {
   margin: 30px auto;
   max-width: 750px;
@@ -138,6 +141,7 @@ footer {
   color: #0004ED;
   margin-bottom: 16px;
 }
+
 .article-content p:first-child::first-letter {
   font-family: 'Merienda', cursive;
   font-size: 3rem;
@@ -148,6 +152,7 @@ footer {
   padding-right: 10px;
   padding-top: 4px;
 }
+
 /* Video Section */
 #video {
   max-width: 900px;
@@ -186,6 +191,7 @@ footer {
   color: #0004ED;
   font-size: 1.15rem;
 }
+
 /* Contact Form & Thank You Page */
 #contact,
 #thanks {
@@ -296,6 +302,7 @@ footer {
 #contact button[type="submit"]:hover {
   background-color: #0035a3;
 }
+
 /* Tablet Breakpoint (960px / 60em and up) */
 @media screen and (min-width: 60em) {
   .gallery-grid {
@@ -322,7 +329,6 @@ footer {
     flex-direction: row;
     gap: 24px;
   }
-}
 
   .gallery figure {
     display: grid;
@@ -341,6 +347,7 @@ footer {
     margin-top: 0;
   }
 }
+
 /* Laptop / Large Screen Breakpoint (1600px / 100em and up) */
 @media screen and (min-width: 100em) {
   .gallery {
