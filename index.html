@@ -8,17 +8,32 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Merienda:wght@300..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>
 
     <header>
-        <h1>About Me</h1>
+      <nav class="navbar">
+        <div class="logo">
+          <img src="bob.svg" class="logo-img" alt="Logo">
+          <h1 class="logo-title">About Me</h1>
+        </div>
+        <div class="navbar-links">
+          <ul>
+            <li><a href="#bio" class="nav-links">Bio</a></li>
+            <li><a href="#gallery" class="nav-links">Gallery</a></li>
+            <li><a href="#lit" class="nav-links">Blog</a></li>
+            <li><a href="#contact" class="nav-links">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
     </header>
 
     <main>
-  <p>Welcome to my first webpage!</p>
-  <img src="bob.svg" alt="Bob graphic" width="200">
-  <img src="avataaars.png" alt="My avatar" width="200">
+  <section id="bio">
+    <p>Welcome to my first webpage!</p>
+    <img src="avataaars.png" alt="My avatar" width="200">
+  </section>
 
   <section class="hobbies">
     <h2>My Hobbies &amp; Interests</h2>
@@ -28,91 +43,93 @@
       <li>Organizing statement jewelry sets</li>
     </ul>
   </section>
-  <section class="gallery">
-  <h2>Photo Gallery</h2>
-  <hr>
-  <div class="gallery-grid">
-    <figure>
-      <img src="img/bangles-wrist-640w.jpg" alt="Close-up of colorful pink, green, and yellow stone-studded bangles with silver charms worn on a wrist">
-      <figcaption>Everyday Bangle Stack</figcaption>
+
+  <section class="gallery" id="gallery">
+    <h2>Photo Gallery</h2>
+    <hr>
+    <div class="gallery-grid">
+      <figure>
+        <img src="img/bangles-wrist-640w.jpg" alt="Close-up of colorful pink, green, and yellow stone-studded bangles with silver charms worn on a wrist">
+        <figcaption>Everyday Bangle Stack</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/jhumka-collection-640w.jpg" alt="Four-tier jewelry display case filled with oxidized silver jhumkas, peacock earrings, and floral studs">
+        <figcaption>My Earring &amp; Jhumka Collection</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/bangle-box-640w.jpg" alt="Open bangle storage box holding rows of vibrant magenta, teal, gold, and navy bangles on a velvet rod">
+        <figcaption>Bangle Storage Roll</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <article class="literary-article" id="lit">
+    <h2>Pride and Prejudice - Jane Austen</h2>
+    <div class="article-content">
+      <p>In vain have I struggled. It will not do. My feelings will not be repressed. You must allow me to tell you how ardently I admire and love you. Elizabeth's astonishment was beyond expression. She stared, coloured, doubted, and was silent. This he considered sufficient encouragement; and the avowal of all that he felt, and had long felt for her, immediately followed.</p>
+
+      <p>Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous.</p>
+    </div>
+  </article>    
+
+  <section id="video">
+    <h2>A Short Video:</h2>
+    <figure class="video-container">
+      <iframe id="myVideo" src="https://www.youtube.com/embed/YufNeXJfV4I" title="Midterm Website Walkthrough" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <figcaption>A quick walkthrough of my Midterm portfolio website.</figcaption>
     </figure>
+  </section>
 
-    <figure>
-      <img src="img/jhumka-collection-640w.jpg" alt="Four-tier jewelry display case filled with oxidized silver jhumkas, peacock earrings, and floral studs">
-      <figcaption>My Earring &amp; Jhumka Collection</figcaption>
-    </figure>
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form method="post" action="https://api.web3forms.com/submit">
+      <input type="hidden" name="access_key" value="20ee0014-9fb5-4dda-97a9-2ebdd281a40f">
+      <input type="hidden" name="subject" value="New message from my About Me page">
+      <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-Akshita-spec/thanks.html">
 
-    <figure>
-      <img src="img/bangle-box-640w.jpg" alt="Open bangle storage box holding rows of vibrant magenta, teal, gold, and navy bangles on a velvet rod">
-      <figcaption>Bangle Storage Roll</figcaption>
-    </figure>
-  </div>
-</section>
-<article class="literary-article">
-  <h2>Pride and Prejudice - Jane Austen</h2>
-  <div class="article-content">
-    <p>In vain have I struggled. It will not do. My feelings will not be repressed. You must allow me to tell you how ardently I admire and love you. Elizabeth's astonishment was beyond expression. She stared, coloured, doubted, and was silent. This he considered sufficient encouragement; and the avowal of all that he felt, and had long felt for her, immediately followed.</p>
+      <fieldset>
+        <legend>Contact Form</legend>
 
-    <p>Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous.</p>
-  </div>
-</article>    
+        <label for="name">Name (required):</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
 
-<section id="video">
-  <h2>A Short Video:</h2>
-  <figure class="video-container">
-    <iframe id="myVideo" src="https://www.youtube.com/embed/YufNeXJfV4I" title="Midterm Website Walkthrough" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    <figcaption>A quick walkthrough of my Midterm portfolio website.</figcaption>
-  </figure>
-</section>
+        <label for="email">Email (required):</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
 
-<section id="contact">
-  <h2>Contact Me</h2>
-  <form method="post" action="https://api.web3forms.com/submit">
-    <input type="hidden" name="access_key" value="20ee0014-9fb5-4dda-97a9-2ebdd281a40f">
-    <input type="hidden" name="subject" value="New message from my About Me page">
-    <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-Akshita-spec/thanks.html">
+        <label for="phone">Phone (optional):</label>
+        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
 
-    <fieldset>
-      <legend>Contact Form</legend>
+        <label for="phone-type">Phone Type (optional):</label>
+        <select id="phone-type" name="phone_type">
+          <option value="">-- Select phone type --</option>
+          <option value="mobile">Mobile</option>
+          <option value="home">Home</option>
+          <option value="work">Work</option>
+        </select>
 
-      <label for="name">Name (required):</label>
-      <input type="text" id="name" name="name" placeholder="Your full name" required>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
 
-      <label for="email">Email (required):</label>
-      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <p>Would you like a follow-up?</p>
+        <ul class="radio-list">
+          <li>
+            <input type="radio" id="followup-yes" name="followup" value="Yes" checked>
+            <label for="followup-yes">Yes, please follow up</label>
+          </li>
+          <li>
+            <input type="radio" id="followup-no" name="followup" value="No">
+            <label for="followup-no">No follow-up needed</label>
+          </li>
+        </ul>
 
-      <label for="phone">Phone (optional):</label>
-      <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567">
+        <div data-class="h-captcha" data-captcha="true"></div>
 
-      <label for="phone-type">Phone Type (optional):</label>
-      <select id="phone-type" name="phone_type">
-        <option value="">-- Select phone type --</option>
-        <option value="mobile">Mobile</option>
-        <option value="home">Home</option>
-        <option value="work">Work</option>
-      </select>
-
-      <label for="message">Message:</label>
-      <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
-
-      <p>Would you like a follow-up?</p>
-      <ul class="radio-list">
-        <li>
-          <input type="radio" id="followup-yes" name="followup" value="Yes" checked>
-          <label for="followup-yes">Yes, please follow up</label>
-        </li>
-        <li>
-          <input type="radio" id="followup-no" name="followup" value="No">
-          <label for="followup-no">No follow-up needed</label>
-        </li>
-      </ul>
-
-      <div data-class="h-captcha" data-captcha="true"></div>
-
-      <button type="submit">Send Message</button>
-    </fieldset>
-  </form>
-</section>
+        <button type="submit">Send Message</button>
+      </fieldset>
+    </form>
+  </section>
 
 </main>
 

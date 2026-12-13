@@ -1,0 +1,100 @@
+/* make scrolling smooth */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 
+ get rid of padding & sizing on body so
+ header is at top
+*/
+body {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* add some padding back to rest of page */
+main {
+  padding: 2vw;
+}
+
+/* navbar */
+.navbar {
+  background-color: #004FED;
+  color: #00EDA5;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+/* logo */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 6vw;
+  width: 6vw;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.logo-title {
+  font-size: 1.2em;
+  background-color: transparent;
+  padding: 0 0 0 0.5rem;
+  margin: 0;
+}
+
+/* navigation list */
+.navbar-links li {
+  list-style: none;
+  display: block;
+  padding: 0.5em 0;
+}
+
+/*  
+ style all a tags in header 
+ and then on hover
+*/
+.navbar-links a {
+  color: #00EDA5;
+  background-color: #004FED;
+  font-size: 2rem;
+  padding: 1rem 1.25rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.navbar-links a:hover,
+.navbar-links a:focus {
+  color: #004FED;
+  background-color: #00EDA5;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* 
+media query for non-mobile nav bar
+min-width set to width of nav elements
+such that no text wraps 
+*/
+@media screen and (min-width: 60rem) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar ul {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+  }
+}
