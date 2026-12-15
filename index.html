@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
+    <link rel="icon" type="image/jpeg" href="img/mycustomlogo.jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Merienda:wght@300..900&display=swap" rel="stylesheet">
@@ -15,9 +16,18 @@
     <header>
       <nav class="navbar">
         <div class="logo">
-          <img src="bob.svg" class="logo-img" alt="Logo">
+          <img src="img/mycustomlogo.jpeg" class="logo-img" alt="AK personal monogram logo">
           <h1 class="logo-title">About Me</h1>
         </div>
+
+        <!-- CSS-Only Mobile Hamburger Toggle -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+        <label for="menu-toggle" class="hamburger-icon" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
         <div class="navbar-links">
           <ul>
             <li><a href="#bio" class="nav-links">Bio</a></li>
@@ -30,17 +40,23 @@
     </header>
 
     <main>
-  <section id="bio">
-    <p>Welcome to my first webpage!</p>
-    <img src="avataaars.png" alt="My avatar" width="200">
+  <!-- Bio Section -->
+  <section id="bio" class="bio-section">
+    <h2>About Me</h2>
+    <img src="avataaars.png" alt="Portrait of Akshita" class="profile-photo">
+    <p>Hi, I'm Akshita! Welcome to my personal web development portfolio. I built this site from the ground up to combine clean, responsive front-end design with the vibrant colors and intricate details that inspire me every day. Learning how semantic HTML, CSS Flexbox, and CSS Grid work together to adapt smoothly from a small phone screen to a wide desktop monitor has turned coding into one of my favorite creative outlets.</p>
+    <p>Outside of building web pages, I love exploring visual storytelling, color theory, and hands-on design. Whether I am experimenting with typography pairings, fine-tuning responsive layouts, or curating traditional jewelry collections, I enjoy paying close attention to craftsmanship and small details that bring a project together.</p>
   </section>
 
+  <!-- Hobbies Section -->
   <section class="hobbies">
     <h2>My Hobbies &amp; Interests</h2>
+    <p>When I step away from my code editor, you can usually find me immersed in creative collecting, styling, and design:</p>
     <ul>
-      <li>Collecting traditional oxidized silver jhumkas</li>
-      <li>Styling colorful stone-studded bangles</li>
-      <li>Organizing statement jewelry sets</li>
+      <li><strong>Collecting traditional oxidized silver jhumkas:</strong> I love hunting for handcrafted bell-shaped earrings featuring intricate peacock motifs, tiny ghungroo bells, and floral filigree work.</li>
+      <li><strong>Styling colorful stone-studded bangles:</strong> Mixing and matching vibrant magenta, emerald, teal, and gold bangles allows me to build custom color palettes—much like choosing hex codes for a website.</li>
+      <li><strong>Organizing statement jewelry sets:</strong> Arranging heirloom and everyday pieces on velvet display rolls keeps every set tangle-free, protected, and ready to wear.</li>
+      <li><strong>Front-end web design &amp; digital art:</strong> Sketching custom monograms, testing color contrast ratios, and experimenting with interactive CSS transitions.</li>
     </ul>
   </section>
 
@@ -65,14 +81,57 @@
     </div>
   </section>
 
+  <!-- Blog Article Section (500+ Words + Interactive Visual Demo) -->
   <article class="literary-article" id="lit">
-    <h2>Pride and Prejudice - Jane Austen</h2>
+    <h2>CSS Image Hover Effects: Bringing Static Galleries to Life</h2>
     <div class="article-content">
-      <p>In vain have I struggled. It will not do. My feelings will not be repressed. You must allow me to tell you how ardently I admire and love you. Elizabeth's astonishment was beyond expression. She stared, coloured, doubted, and was silent. This he considered sufficient encouragement; and the avowal of all that he felt, and had long felt for her, immediately followed.</p>
+      <p>Static images on a webpage communicate information quickly, yet modern web design relies on subtle interactive cues to guide a visitor's attention and make an interface feel responsive. CSS image hover effects allow front-end developers to animate images smoothly when a user moves their cursor over them—all without writing a single line of JavaScript. By combining core properties such as <code>transition</code>, <code>transform</code>, and <code>opacity</code>, a plain photo grid can turn into an engaging visual experience.</p>
 
-      <p>Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice, that the experience of three-and-twenty years had been insufficient to make his wife understand his character. Her mind was less difficult to develop. She was a woman of mean understanding, little information, and uncertain temper. When she was discontented, she fancied herself nervous.</p>
+      <p>At the heart of every smooth hover effect is the CSS <code>transition</code> property. Without a transition, changing an image's size or brightness on <code>:hover</code> happens instantaneously, which can feel jarring to the user. Adding <code>transition: transform 0.35s ease;</code> tells the browser to interpolate the change gradually over 350 milliseconds, creating a natural acceleration and deceleration curve. Pairing transitions with hardware-accelerated properties like <code>transform</code> and <code>opacity</code> also ensures smooth 60-frames-per-second performance across both desktop and mobile browsers.</p>
+
+      <p>Three popular techniques cover most real-world portfolio needs. First, the <strong>zoom-in scale effect</strong> uses <code>transform: scale(1.08)</code> inside a parent container set to <code>overflow: hidden</code>. Hiding overflow keeps the image's outer frame locked in place while the photo inside gently enlarges, giving the impression of looking closer through a camera lens. Second, <strong>caption overlays</strong> position a translucent text layer over the image with <code>opacity: 0</code> at rest and fade it to <code>opacity: 1</code> on hover, keeping galleries clean while revealing extra details on demand. Third, <strong>filter and elevation shifts</strong> combine <code>box-shadow</code>, <code>translateY()</code>, or <code>filter: brightness()</code> to lift an image card slightly off the page.</p>
+
+      <p>Accessibility and usability remain essential when designing hover states. Because touchscreens on phones and tablets do not have a traditional mouse cursor, critical text or navigation links should never be hidden exclusively behind a <code>:hover</code> trigger. Developers should also pair <code>:hover</code> selectors with <code>:focus-within</code> so keyboard users tabbing through interactive cards experience the exact same visual feedback.</p>
     </div>
-  </article>    
+
+    <!-- Embedded Live Visual Demonstration -->
+    <div class="blog-demo">
+      <h3>Interactive Demo: Hover (or Tap) Each Card to Compare Effects</h3>
+      <div class="demo-grid">
+        <figure class="demo-card demo-zoom">
+          <div class="demo-img-wrap">
+            <img src="img/bangles-wrist-640w.jpg" alt="Bangle stack demonstrating CSS scale zoom hover effect">
+          </div>
+          <figcaption><strong>1. Scale Zoom</strong> (<code>transform: scale(1.1)</code>)</figcaption>
+        </figure>
+
+        <figure class="demo-card demo-overlay">
+          <div class="demo-img-wrap">
+            <img src="img/jhumka-collection-640w.jpg" alt="Jhumka earring display demonstrating CSS caption overlay hover effect">
+            <div class="overlay-text">Oxidized Silver Jhumkas — Revealed via Opacity Transition</div>
+          </div>
+          <figcaption><strong>2. Fade Overlay</strong> (<code>opacity: 0 → 1</code>)</figcaption>
+        </figure>
+
+        <figure class="demo-card demo-glow">
+          <div class="demo-img-wrap">
+            <img src="img/bangle-box-640w.jpg" alt="Bangle box demonstrating CSS lift and brightness hover effect">
+          </div>
+          <figcaption><strong>3. Lift &amp; Glow</strong> (<code>translateY + box-shadow</code>)</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- Cited Resources -->
+    <div class="blog-sources">
+      <h3>Sources &amp; Further Reading</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions" target="_blank" rel="noopener noreferrer">MDN Web Docs: Using CSS Transitions</a></li>
+        <li><a href="https://www.w3schools.com/howto/howto_css_image_overlay.asp" target="_blank" rel="noopener noreferrer">W3Schools: How To Create Image Hover Overlay Effects</a></li>
+        <li><a href="https://css-tricks.com/almanac/properties/t/transform/" target="_blank" rel="noopener noreferrer">CSS-Tricks: A Complete Guide to CSS Transform</a></li>
+      </ul>
+    </div>
+  </article>
 
   <section id="video">
     <h2>A Short Video:</h2>
@@ -133,9 +192,13 @@
 
 </main>
 
-   <footer>
-        <p>&copy; 2026 Designed by Akshita</p>
-    </footer>
+   <!-- Footer with GitHub Repository Link -->
+  <footer>
+    <p>&copy; 2026 Designed by Akshita</p>
+    <p>
+      <a href="https://github.com/rvcc-grid/fa26-about-me-Akshita-spec" target="_blank" rel="noopener noreferrer">View Source Code on GitHub</a>
+    </p>
+  </footer>
 
 <script src="https://web3forms.com/client/script.js" async defer></script>
 
